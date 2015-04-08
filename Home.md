@@ -2,7 +2,7 @@
 
 Before you try to install the iceLogo server you must have a fully functional Tomcat (or similar) server installed
 
-1. Copy the created icelogoserver.war file to your local Tomcat/webapps directory.
+1. Copy the created icelogoserver.war file to your local *Tomcat/webapps* directory.
 2. (Re)Start Tomcat.
 3. Download *uniprot_sprot.fasta.gz* from ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/complete/
 4. Unzip the fasta database to *Tomcat/webapps/icelogoserver*.
