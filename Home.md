@@ -1,5 +1,5 @@
-Welcome to the icelogoserver wiki!
+Welcome to the IceLogo server wiki!
 
 This wiki consists of the following page:
 
-  * [[Manual: how to set up icelogoserver|Manual]]
+  * [[Manual: how to set up IceLogo server|Manual]]
